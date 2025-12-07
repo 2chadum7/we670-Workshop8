@@ -25,8 +25,9 @@ export default function NavbarBase() {
                         </Nav.Link>
 
                         <NavDropdown title="ข้อมูลสินค้า" id="basic-nav-dropdown">
-                            <NavDropdown.Item href="#">รองเท้า</NavDropdown.Item>
-                            <NavDropdown.Item href="#">กระเป๋า</NavDropdown.Item>
+                            <NavDropdown.Item as={Link} to="/products">
+                                สินค้าทั้งหมด
+                            </NavDropdown.Item>
                         </NavDropdown>
 
                         <Nav.Link as={Link} to="/about">
